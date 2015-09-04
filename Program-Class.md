@@ -21,7 +21,7 @@ String[] | flags | 番組のフラッグ | 例：字, 再
 Channel | channel | 番組のチャンネル | 詳しくは[[Channnelクラス|Channel Class]]を参照
 
 ## メソッド
-上の表の説明のものを返却します
+上記のものを返却します
 
 * String getId()
 
