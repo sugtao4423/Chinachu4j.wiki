@@ -1,6 +1,15 @@
 # Chinachu4j
 メソッドが増えてきてREADME.mdだと読みづらいのでWikiを作成しました
 
+#### コンストラクタ
+```Java
+String address = "https://hogehoge:10772/";
+String username = "hoge";
+String password = "anoano";
+
+Chinachu4j chinachu = new Chinachu4j(address, username, password);
+```
+
 ## [[Methods|Methods]]
 * [[GET|Methods#get]]
 	* [[エンコードパラメータ|Methods#エンコードパラメータ]]
