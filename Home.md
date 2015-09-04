@@ -1,0 +1,2 @@
+# Chinachu4j
+メソッドが増えてきてREADME.mdだと読みづらいのでWikiを作成しました
