@@ -15,7 +15,7 @@ String[] getChannelList()
 ex. String[0]: ＮＨＫ総合１・東京,GR_1024
 
 * 予約済みリストの取得  
-Program[] getReserves()
+Reserve[] getReserves()
 
 * 録画中のリストの取得  
 Program[] getRecording()
@@ -28,7 +28,7 @@ ex. size = 1280x720
 if size=null 320x180.
 
 * 録画済みのリストの取得  
-Program[] getRecorded()
+Recorded[] getRecorded()
 
 * 録画済みのキャプチャの取得（Base64）  
 String getRecordedImage(String id, int pos, String size)  
