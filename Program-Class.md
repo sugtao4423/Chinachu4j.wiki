@@ -18,7 +18,7 @@ long | start | 番組の開始時刻 | UNIX time (ミリ秒)
 long | end | 番組の終了時刻 | UNIX time (ミリ秒)
 int | seconds | 番組の長さ | 秒
 String[] | flags | 番組のフラッグ | 例：字, 再
-Channel | channel | 番組のチャンネル | 詳しくは[[Channnelクラス|Channel Class]]を参照
+Channel | channel | 番組のチャンネル | [[Channnelクラス|Channel Class]]を参照
 
 ## メソッド
 上記のものを返却します
