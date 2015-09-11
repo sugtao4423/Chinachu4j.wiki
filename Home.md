@@ -22,3 +22,6 @@ Chinachu4j chinachu = new Chinachu4j(address, username, password);
 
 * [[Channel.java|Channel Class]]  
 チャンネルのデータクラス
+
+* [[Reserve.java|Reserve Class]]  
+予約のデータクラス
