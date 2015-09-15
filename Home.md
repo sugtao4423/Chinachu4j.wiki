@@ -31,6 +31,7 @@ Chinachu4j chinachu = new Chinachu4j(address, username, password);
 * [[DELETE|Methods#delete]]
 	* [[予約の削除|Methods#予約の削除]]
 	* [[ルールの削除|Methods#ルールの削除]]
+	* [[録画済みファイルの削除|Methods#録画済みファイルの削除]]
 
 ## データクラス
 * [[Program.java|Program Class]]  
