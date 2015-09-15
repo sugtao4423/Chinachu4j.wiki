@@ -25,3 +25,9 @@ Chinachu4j chinachu = new Chinachu4j(address, username, password);
 
 * [[Reserve.java|Reserve Class]]  
 予約のデータクラス
+
+* [[Recorded.java|Recorded Class]]
+録画済みのデータクラス
+
+* [[Tuner.java|Tuner Class]]
+チューナーのデータクラス
