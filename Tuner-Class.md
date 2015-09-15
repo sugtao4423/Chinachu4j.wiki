@@ -9,7 +9,7 @@
 --- | --- | --- | ---
 String | name | | 例：PT3-T1
 String | isScrambling
-String[] | types | | 例：GR, BS
+String[] | types | 放送波 | 例：GR, BS
 String | command | 録画コマンド
 int | n | | pt3video0の0、pt3video1の1
 
