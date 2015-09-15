@@ -1,7 +1,7 @@
 # Recorded.java
 録画済みのデータクラス
 
-# コンストラクタ
+## コンストラクタ
 コンストラクタでデータをセットします  
 引数
 
@@ -16,7 +16,7 @@ Tuner | tuner | チューナーのデータクラス | [[Tunerクラス|Tuner Cl
 String | recorded | 録画済みのデータパス
 String | command | 録画コマンド
 
-# メソッド
+## メソッド
 上記のものを返却します
 
 * Program getProgram()
