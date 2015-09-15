@@ -1,15 +1,27 @@
 # 目次
 * [GET](#get)  
+	* [番組表（局ごと）の取得](#番組表（局ごと）の取得)
+	* 局リストの取得
+	* 予約済みリストの取得
+	* 録画中のリストの取得
+	* 録画中のキャプチャの取得（Base64）
+	* 録画済みのリストの取得
+	* 録画済みのキャプチャの取得（Base64）
+	* 録画中のストリーミング再生
+	* 録画中のストリーミング再生（エンコード有り）
+	* 録画済みのストリーミング再生
+	* 録画済みのストリーミング再生（エンコード有り）
+	* ルールの取得
 	* [エンコードパラメータ](#エンコードパラメータ)
 * [PUT](#put)  
 * [DELETE](#delete)
 
 # GET
-* 番組表（局ごと）の取得  
+#### 番組表（局ごと）の取得  
 Program[] getChannelSchedule(String channelId)  
 channelId = 放送局のID
 
-* 局リストの取得  
+#### 局リストの取得  
 String[] getChannelList()  
 局のリストをString配列で返却  
 ex. String[0]: ＮＨＫ総合１・東京,GR_1024
@@ -63,6 +75,9 @@ programId = 番組ID
 type = type: m2ts, f4v, flv, webm, asf  
 params: [下のエンコードパラメータ参照](#エンコードパラメータ)
 
+* ルールの取得  
+Rule[] getRules()
+
 ### エンコードパラメータ
 null値の場合はURLに含めません  
 値がない場合は必ずnull値を設定してください  
@@ -80,8 +95,15 @@ null値の場合はURLに含めません
 void putReserve(String programId)  
 programId = 番組ID
 
+* 録画済みリストのクリーンアップ  
+void recordedCleanUp()
+
 
 # DELETE
 * 予約の削除  
 void delReserve(String programId)  
 programId = 番組ID
+
+* ルールの削除  
+void delRule(String ruleNum)  
+ruleNum = ルールの番号（0開始）
