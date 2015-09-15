@@ -47,3 +47,6 @@ Chinachu4j chinachu = new Chinachu4j(address, username, password);
 
 * [[Tuner.java|Tuner Class]]  
 チューナーのデータクラス
+
+* [[Rule.java|Rule Class]]  
+ルールのデータクラス
