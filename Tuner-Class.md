@@ -1,7 +1,7 @@
 # Tuner.java
 チューナーのデータクラス
 
-# コンストラクタ
+## コンストラクタ
 コンストラクタでデータをセットします  
 引数
 
@@ -13,7 +13,7 @@ String[] | types | 放送波 | 例：GR, BS
 String | command | 録画コマンド
 int | n | | pt3video0の0、pt3video1の1
 
-# メソッド
+## メソッド
 上記のものを返却します
 
 * String getName()
