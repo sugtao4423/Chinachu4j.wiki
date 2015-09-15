@@ -114,5 +114,5 @@ void delRule(String ruleNum)
 ruleNum = ルールの番号（0開始）
 
 #### 録画済みファイルの削除
-void delRecordedFile(String programId)
+void delRecordedFile(String programId)  
 programId = 削除する録画済みファイルの番組ID
