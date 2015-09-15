@@ -13,8 +13,8 @@ boolean | isConflict
 String | recordedFormat | 録画ファイル名フォーマット
 boolean | isSigTerm
 Tuner | tuner | チューナーのデータクラス | [[Tunerクラス|Tuner Class]]を参照
-String | recorded | 録画済みのパスだった気がする
-String | command
+String | recorded | 録画済みのデータパス
+String | command | 録画コマンド
 
 # メソッド
 上記のものを返却します
