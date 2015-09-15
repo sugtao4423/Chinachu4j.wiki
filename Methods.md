@@ -1,20 +1,24 @@
 # 目次
-* [GET](#get)  
-	* [番組表（局ごと）の取得](#番組表（局ごと）の取得)
-	* 局リストの取得
-	* 予約済みリストの取得
-	* 録画中のリストの取得
-	* 録画中のキャプチャの取得（Base64）
-	* 録画済みのリストの取得
-	* 録画済みのキャプチャの取得（Base64）
-	* 録画中のストリーミング再生
-	* 録画中のストリーミング再生（エンコード有り）
-	* 録画済みのストリーミング再生
-	* 録画済みのストリーミング再生（エンコード有り）
-	* ルールの取得
+* [GET](#get)
+	* [番組表（局ごと）の取得](#番組表局ごとの取得)
+	* [局リストの取得](#局リストの取得)
+	* [予約済みリストの取得](#予約済みリストの取得)
+	* [録画中のリストの取得](#録画中のリストの取得)
+	* [録画中のキャプチャの取得（Base64）](#録画中のキャプチャの取得Base64)
+	* [録画済みのリストの取得](#録画済みのリストの取得)
+	* [録画済みのキャプチャの取得（Base64）](#録画済みのキャプチャの取得Base64)
+	* [録画中のストリーミング再生](#録画中のストリーミング再生)
+	* [録画中のストリーミング再生（エンコード有り）](#録画中のストリーミング再生エンコード有り)
+	* [録画済みのストリーミング再生](#録画済みのストリーミング再生)
+	* [録画済みのストリーミング再生（エンコード有り）](#録画済みのストリーミング再生エンコード有り)
+	* [ルールの取得](#ルールの取得)
 	* [エンコードパラメータ](#エンコードパラメータ)
-* [PUT](#put)  
+* [PUT](#put)
+	* [予約の追加](#予約の追加)
+	* [録画済みリストのクリーンアップ](#録画済みリストのクリーンアップ)
 * [DELETE](#delete)
+	* [予約の削除](#予約の削除)
+	* [ルールの削除](#ルールの削除)
 
 # GET
 #### 番組表（局ごと）の取得  
@@ -26,23 +30,23 @@ String[] getChannelList()
 局のリストをString配列で返却  
 ex. String[0]: ＮＨＫ総合１・東京,GR_1024
 
-* 予約済みリストの取得  
+#### 予約済みリストの取得  
 Reserve[] getReserves()
 
-* 録画中のリストの取得  
+#### 録画中のリストの取得  
 Program[] getRecording()
 
-* 録画中のキャプチャの取得（Base64）  
+#### 録画中のキャプチャの取得（Base64）  
 String getRecordingImage(String id, String size)  
 Base64エンコードされたStringを返却  
 id = 番組ID  
 ex. size = 1280x720  
 if size=null 320x180.
 
-* 録画済みのリストの取得  
+#### 録画済みのリストの取得  
 Recorded[] getRecorded()
 
-* 録画済みのキャプチャの取得（Base64）  
+#### 録画済みのキャプチャの取得（Base64）  
 String getRecordedImage(String id, int pos, String size)  
 Base64エンコードされたStringを返却  
 id = 番組ID  
@@ -51,34 +55,34 @@ if pos=-1 7.
 ex. size = 1280x720  
 if size=null 320x180.
 
-* 録画中のストリーミング再生  
+#### 録画中のストリーミング再生  
 String getNonEncRecordingMovie(String programId)  
 URLを返却  
 programId = 番組ID
 
-* 録画中のストリーミング再生（エンコード有り）  
+#### 録画中のストリーミング再生（エンコード有り）  
 String getEncRecordingMovie(String programId, String type, String[] params)  
 URLを返却  
 programId = 番組ID  
 type = m2ts, f4v, flv, webm, asf  
 params: [下のエンコードパラメータ参照](#エンコードパラメータ)
 
-* 録画済みのストリーミング再生  
+#### 録画済みのストリーミング再生  
 String getNonEncRecordedMovie(String programId)  
 URLを返却  
 programId = 番組ID
 
-* 録画済みのストリーミング再生（エンコード有り）  
+#### 録画済みのストリーミング再生（エンコード有り）  
 String getEncRecordedMovie(String programId, String type, String[] params)  
 URLを返却  
 programId = 番組ID  
 type = type: m2ts, f4v, flv, webm, asf  
 params: [下のエンコードパラメータ参照](#エンコードパラメータ)
 
-* ルールの取得  
+#### ルールの取得  
 Rule[] getRules()
 
-### エンコードパラメータ
+#### エンコードパラメータ
 null値の場合はURLに含めません  
 値がない場合は必ずnull値を設定してください  
 [0]: コンテナフォーマット   mpegts, flv, asf, webm  
@@ -91,19 +95,19 @@ null値の場合はURLに含めません
 
 
 # PUT
-* 予約の追加  
+#### 予約の追加  
 void putReserve(String programId)  
 programId = 番組ID
 
-* 録画済みリストのクリーンアップ  
+#### 録画済みリストのクリーンアップ  
 void recordedCleanUp()
 
 
 # DELETE
-* 予約の削除  
+#### 予約の削除  
 void delReserve(String programId)  
 programId = 番組ID
 
-* ルールの削除  
+#### ルールの削除  
 void delRule(String ruleNum)  
 ruleNum = ルールの番号（0開始）
