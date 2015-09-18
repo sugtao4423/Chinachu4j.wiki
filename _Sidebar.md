@@ -1,9 +1,6 @@
 * [[Home|Home]]
-
 * [[Methods|Methods]]
-
 * データクラス
-
  * [[Program.java|Program Class]] - 番組
  * [[Channel.java|Channel Class]] - チャンネル
  * [[Reserve.java|Reserve Class]] - 予約
