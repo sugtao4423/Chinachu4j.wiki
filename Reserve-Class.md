@@ -11,6 +11,7 @@ Program | program | 番組のデータクラス | [[Programクラス|Program Cla
 boolean | isManualReserved | 手動で設定したか
 boolean | isConflict
 String | recordedFormat | 録画ファイル名フォーマット
+boolean | isSkip | 自動予約をスキップするか
 
 ## メソッド
 上記のものを返却します
@@ -22,3 +23,5 @@ String | recordedFormat | 録画ファイル名フォーマット
 * boolean getIsConflict()
 
 * String getRecordedFormat()
+
+* boolean getIsSkip()
