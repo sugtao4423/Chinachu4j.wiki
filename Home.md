@@ -14,7 +14,7 @@ Chinachu4j chinachu = new Chinachu4j(address, username, password);
 * [[GET|Methods#get]]
 	* [[全チャンネルの番組表の取得|Methods#全チャンネルの番組表の取得]]
 	* [[全チャンネルから番組検索|Methods#全チャンネルから番組検索]]
-	* [[番組表（局ごと）の取得|Methods#番組表局ごとの取得]]
+	* [[各チャンネルの番組表の取得|Methods#各チャンネルの番組表の取得]]
 	* [[局リストの取得|Methods#局リストの取得]]
 	* [[予約済みリストの取得|Methods#予約済みリストの取得]]
 	* [[録画中のリストの取得|Methods#録画中のリストの取得]]
