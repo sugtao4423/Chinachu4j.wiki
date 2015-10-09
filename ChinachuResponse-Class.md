@@ -1,5 +1,5 @@
 # ChinachuResponse.java
-Chinachuからのレスポンスを返すクラス。
+Chinachuからのレスポンスのデータクラス
 
 ## コンストラクタ
 引数
