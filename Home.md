@@ -53,3 +53,6 @@ Chinachu4j chinachu = new Chinachu4j(address, username, password);
 
 * [[Rule.java|Rule Class]]  
 ルールのデータクラス
+
+* [[ChinachuResponse.java|ChinachuResponse Class]]  
+Chinachuからのレスポンスのデータクラス
