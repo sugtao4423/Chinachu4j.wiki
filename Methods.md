@@ -106,22 +106,22 @@ null値の場合はURLに含めません
 
 # PUT
 #### 予約の追加
-void putReserve(String programId)  
+ChinachuResponse putReserve(String programId)  
 programId = 番組ID
 
 #### 録画済みリストのクリーンアップ
-void recordedCleanUp()
+ChinachuResponse recordedCleanUp()
 
 
 # DELETE
 #### 予約の削除
-void delReserve(String programId)  
+ChinachuResponse delReserve(String programId)  
 programId = 番組ID
 
 #### ルールの削除
-void delRule(String ruleNum)  
+ChinachuResponse delRule(String ruleNum)  
 ruleNum = ルールの番号（0開始）
 
 #### 録画済みファイルの削除
-void delRecordedFile(String programId)  
+ChinachuResponse delRecordedFile(String programId)  
 programId = 削除する録画済みファイルの番組ID
