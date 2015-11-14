@@ -14,6 +14,7 @@ int | responseCode | HTTPステータスコード | getResponseCode()をその�
 ステータスコード | メッセージ
 --- | ---
 200 | リクエストは成功し、正常に処理されました。
+201 | リクエストは完了し、作成されました。
 202 | リクエストは受理されました。処理は続行されます。
 400 | 不正なリクエストです。
 401 | 認証が必要です。
@@ -37,7 +38,7 @@ int | responseCode | HTTPステータスコード | getResponseCode()をその�
 --- | --- | ---
 int | responseCode | ステータスコード
 String | message | 上記のメッセージ
-boolean | result | ステータスコードが200、202の場合true
+boolean | result | ステータスコードが200、201、202の場合true
 
 ## メソッド
 上記のものを返却します
