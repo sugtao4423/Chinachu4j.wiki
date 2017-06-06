@@ -17,7 +17,7 @@ String | episode | 番組の話数 | たまにnが入るらしいのでString
 long | start | 番組の開始時刻 | UNIX time (ミリ秒)
 long | end | 番組の終了時刻 | UNIX time (ミリ秒)
 int | seconds | 番組の長さ | 秒
-String[] | flags | 番組のフラッグ | 例：字, 再
+String[] | flags | 番組のフラグ | 例：字, 再
 Channel | channel | 番組のチャンネル | [[Channnelクラス|Channel Class]]を参照
 
 ## メソッド
