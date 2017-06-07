@@ -17,6 +17,8 @@
 	* [エンコードパラメータ](#エンコードパラメータ)
 * [PUT](#put)
 	* [予約の追加](#予約の追加)
+	* [自動予約のスキップ](#自動予約のスキップ)
+	* [自動予約のスキップ解除](#自動予約のスキップ解除)
 	* [録画済みリストのクリーンアップ](#録画済みリストのクリーンアップ)
 * [DELETE](#delete)
 	* [予約の削除](#予約の削除)
@@ -119,6 +121,16 @@ null値の場合はURLに含めません
 # PUT
 ### 予約の追加
 `ChinachuResponse putReserve(String programId)`
+
+`programId`: 番組ID
+
+### 自動予約のスキップ
+`ChinachuResponse reserveSkip(String programId)`
+
+`programId`: 番組ID
+
+### 自動予約のスキップ解除
+`ChinachuResponse reserveUnskip(String programId)`
 
 `programId`: 番組ID
 
