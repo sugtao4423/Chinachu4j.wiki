@@ -7,12 +7,12 @@
 
 型 | 名前 | 説明 | 備考
 --- | --- | --- | ---
-Program | program | 番組のデータクラス | [[Programクラス|Program Class]]を参照
+Program | program | 番組のデータクラス | [[Programクラス\|Program Class]]を参照
 boolean | isManualReserved | 手動で予約されたものか
 boolean | isConflict
 String | recordedFormat | 録画ファイル名フォーマット
 boolean | isSigTerm
-Tuner | tuner | チューナーのデータクラス | [[Tunerクラス|Tuner Class]]を参照
+Tuner | tuner | チューナーのデータクラス | [[Tunerクラス\|Tuner Class]]を参照
 String | recorded | 録画済みのデータパス
 String | command | 録画コマンド
 
