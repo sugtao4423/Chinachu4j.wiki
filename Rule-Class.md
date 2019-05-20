@@ -22,7 +22,7 @@ String[] | ignoreTitles | 無視タイトル
 String[] | reserveDescriptions | 対象説明文
 String[] | ignoreDescriptions | 無視説明文
 String | recordedFormat | 録画ファイル名フォーマット
-boolean | isDisabled | ルールが有効か無効か | 注意：無効の場合true
+boolean | isDisabled | ルールが有効か無効か | 注意: 無効の場合true
 
 ## メソッド
 上記のものを返却します
