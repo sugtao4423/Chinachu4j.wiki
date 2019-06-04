@@ -13,7 +13,7 @@ String | title | 番組のタイトル
 String | subTitle | 番組のサブタイトル
 String | fullTitle | 番組のフルタイトル
 String | detail | 番組の詳細
-String | episode | 番組の話数 | たまにnが入るらしいのでString
+int | episode | 番組の話数
 long | start | 番組の開始時刻 | UNIX time (ミリ秒)
 long | end | 番組の終了時刻 | UNIX time (ミリ秒)
 int | seconds | 番組の長さ | 秒
@@ -35,7 +35,7 @@ Channel | channel | 番組のチャンネル | [[Channnelクラス\|Channel Clas
 
 * String getDetail()
 
-* String getEpisode()
+* int getEpisode()
 
 * long getStart()
 
